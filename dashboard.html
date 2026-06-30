@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | AgroLink</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="AgroLink home">
+      <span class="brand-mark leaf-mark">AL</span>
+      <span>AgroLink</span>
+    </a>
+    <nav class="nav-links" aria-label="Dashboard navigation">
+      <a href="index.html">Homepage</a>
+      <a href="farmers.html">Farmers</a>
+      <a href="buyers.html">Buyers</a>
+      <a href="marketplace.html">Marketplace</a>
+      <a href="logistics.html">Logistics</a>
+
+    </nav>
+    <div class="auth-links">
+      <a href="#" onclick="logout()">Log out</a>
+    </div>
+  </header>
+
+  <main class="dashboard-shell">
+    <section class="dashboard-hero">
+      <div>
+        <p class="eyebrow">Live dashboard</p>
+        <h1 id="greeting"></h1>
+        <p class="hero-text">Track buyer requests, active deliveries, crop listings, and payment readiness from one working screen.</p>
+      </div>
+      <a class="solid-button large" href="signup.html">Add new listing</a>
+    </section>
+
+    <section class="dashboard-grid" aria-label="Dashboard summary">
+      <article class="stat-card">
+        <span>Open buyer requests</span>
+        <strong>24</strong>
+        <small>6 match your stock</small>
+      </article>
+      <article class="stat-card">
+        <span>Active deliveries</span>
+        <strong>8</strong>
+        <small>2 arriving this hour</small>
+      </article>
+      <article class="stat-card">
+        <span>Listed produce</span>
+        <strong>13.4t</strong>
+        <small>Fresh stock online</small>
+      </article>
+      <article class="stat-card">
+        <span>Pending payments</span>
+        <strong>$4.8k</strong>
+        <small>Escrow protected</small>
+      </article>
+    </section>
+
+    <section class="work-panel dashboard-menu" aria-label="Dashboard menu">
+      <div class="panel-heading">
+        <h2>Platform menu</h2>
+        <span>Quick links</span>
+      </div>
+      <div class="menu-list">
+        <a href="index.html">
+          <strong>Homepage</strong>
+          <span>Return to the public platform overview.</span>
+        </a>
+        <a href="farmers.html">
+          <strong>Farmers list</strong>
+          <span>View verified farmers, locations, crops, and active stock.</span>
+        </a>
+        <a href="buyers.html">
+          <strong>Buyers</strong>
+          <span>Manage wholesalers, retailers, restaurants, and processors.</span>
+        </a>
+        <a href="marketplace.html">
+          <strong>Marketplace</strong>
+          <span>Browse live crop offers and buyer requests.</span>
+        </a>
+        <a href="logistics.html">
+          <strong>Logistics</strong>
+          <span>Track deliveries, routes, pickup windows, and ETAs.</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="dashboard-panels">
+      <article class="work-panel" id="orders">
+        <div class="panel-heading">
+          <h2>Priority orders</h2>
+          <span>Live</span>
+        </div>
+        <div class="order-row">
+          <div>
+            <strong>Green Valley Restaurant</strong>
+            <p>240 kg tomatoes, Grade A</p>
+          </div>
+          <span class="status ready">Ready</span>
+        </div>
+        <div class="order-row">
+          <div>
+            <strong>Northside Processor</strong>
+            <p>3 tons maize, pickup requested</p>
+          </div>
+          <span class="status review">Review</span>
+        </div>
+        <div class="order-row">
+          <div>
+            <strong>FreshMart Depot</strong>
+            <p>1.2 tons avocado, cold-chain route</p>
+          </div>
+          <span class="status moving">Moving</span>
+        </div>
+      </article>
+
+      <article class="work-panel" id="routes">
+        <div class="panel-heading">
+          <h2>Route monitor</h2>
+          <span>ETA</span>
+        </div>
+        <img src="assets/logistics-dashboard.png" alt="Real-time logistics route dashboard">
+      </article>
+    </section>
+
+    <section class="work-panel listing-panel" id="listings">
+      <div class="panel-heading">
+        <h2>Active listings</h2>
+        <span>3 fresh offers</span>
+      </div>
+      <div class="listing-table">
+        <div class="listing-head">
+          <span>Crop</span>
+          <span>Quantity</span>
+          <span>Price</span>
+          <span>Status</span>
+        </div>
+        <div>
+          <span>Tomatoes</span>
+          <span>240 kg</span>
+          <span>$1.40/kg</span>
+          <span>Matched</span>
+        </div>
+        <div>
+          <span>Maize</span>
+          <span>3 tons</span>
+          <span>$220/ton</span>
+          <span>Negotiating</span>
+        </div>
+        <div>
+          <span>Avocado</span>
+          <span>1.2 tons</span>
+          <span>$2.10/kg</span>
+          <span>In transit</span>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script>
+
+function showGreeting(){
+
+    const hour = new Date().getHours();
+
+    let greeting = "";
+
+    if(hour >= 5 && hour < 12){
+
+        greeting = "🌅 Good Morning";
+
+    }
+
+    else if(hour >= 12 && hour < 17){
+
+        greeting = "☀️ Good Afternoon";
+
+    }
+
+    else if(hour >= 17 && hour < 21){
+
+        greeting = "🌇 Good Evening";
+
+    }
+
+    else{
+
+        greeting = "🌙 Good Night";
+
+    }
+
+    document.getElementById("greeting").innerHTML =
+        greeting + ", Griffeon 👋";
+}
+
+showGreeting();
+
+</script>
+
+</body>
+</html>
+<script>
+
+function logout(){
+
+    localStorage.removeItem("loggedIn");
+
+    localStorage.removeItem("userEmail");
+
+    window.location.href="index.html";
+
+}
+
+</script>
+</body>
+</html>

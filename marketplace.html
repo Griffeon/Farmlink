@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marketplace | AgroLink</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="dashboard.html">
+      <span class="brand-mark leaf-mark">AL</span>
+      <span>AgroLink</span>
+    </a>
+    <nav class="nav-links" aria-label="Marketplace navigation">
+      <a href="index.html">Homepage</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="farmers.html">Farmers</a>
+      <a href="buyers.html">Buyers</a>
+      <a class="active" href="marketplace.html">Marketplace</a>
+      <a href="logistics.html">Real-time Logistics</a>
+    </nav>
+    <div class="auth-links">
+      <a class="ghost-button" href="index.html">Log out</a>
+    </div>
+  </header>
+
+  <main class="dashboard-shell">
+    <section class="dashboard-hero">
+      <div>
+        <p class="eyebrow">Marketplace</p>
+        <h1>Farmer uploads, buyer orders, and live conversations.</h1>
+        <p class="hero-text">Farmers publish fresh produce here. Buyers can browse available items, reserve stock, and message the farmer directly before pickup or delivery.</p>
+      </div>
+      <a class="solid-button large" href="#upload">Upload produce</a>
+    </section>
+
+    <section class="market-shell">
+      <div class="market-main">
+        <section class="work-panel" id="upload">
+          <div class="panel-heading">
+            <h2>Farmer produce upload</h2>
+            <span>Demo form</span>
+          </div>
+          <form class="upload-form">
+            <label>
+              Farmer name
+              <input type="text" placeholder="e.g. Griffeon Farms">
+            </label>
+            <label>
+              Produce item
+              <input type="text" placeholder="e.g. Tomatoes">
+            </label>
+            <label>
+              Quantity
+              <input type="text" placeholder="e.g. 500 kg">
+            </label>
+            <label>
+              Price
+              <input type="text" placeholder="e.g. GHS 3.50 / kg">
+            </label>
+            <label>
+              Pickup location
+              <input type="text" placeholder="e.g. Takoradi">
+            </label>
+            <button class="solid-button full" type="button">Publish listing</button>
+          </form>
+        </section>
+
+        <section class="market-products" aria-label="Uploaded farmer produce">
+         <section class="market-products" aria-label="Uploaded farmer produce">
+
+    <article class="market-item">
+        <img src="assets/tomatoes.jpg" alt="Tomatoes">
+        <h3>TOMATOES</h3>
+        <p>Fresh organic tomatoes harvested today.</p>
+        <h4>GH₵3.50/kg</h4>
+       <button
+class="solid-button full"
+onclick="openChat('Tomatoes','Griffeon Farms','GH₵3.50/kg')">
+Message Farmer
+</button>
+    </article>
+
+    <article class="market-item">
+        <img src="assets/peppers.jpg" alt="Peppers">
+        <h3>PEPPERS</h3>
+        <p>Uploaded by Green Valley Co-op<br>Kumasi, ready tomorrow</p>
+<p>Fresh bell peppers from Kumasi.</p>
+        <h4>GH₵5.00/kg</h4>
+        <button
+class="solid-button full"
+onclick="openChat('Peppers','Green Valley Co-op','GH₵5.00/kg')">
+Message Farmer
+</button>
+    </article>
+
+    <article class="market-item">
+        <img src="assets/maize.jpg" alt="Maize">
+        <h3>MAIZE</h3>
+        <p>Fresh maize harvested this week.</p>
+        <h4>GH₵2.20/kg</h4>
+      <button
+class="solid-button full"
+onclick="openChat('Fresh Maize','Monneys North Ridge Farms','GH₵2.20/kg')">
+Message Farmer
+</button>
+       
+    </article>
+
+    <article class="market-item">
+        <img src="assets/carrots.jpg" alt="Carrots">
+        <h3>CARROTS</h3>
+        <p>Premium carrots ready for delivery.</p>
+        <h4>GH₵3.00/kg</h4>
+      <button
+class="solid-button full"
+onclick="openChat('Carrots','Benards Arena','GH₵3.00/kg')">
+Message Farmer
+</button>
+    </article>
+
+    <article class="market-item">
+        <img src="assets/onions.jpg" alt="Onions">
+        <h3>ONIONS</h3>
+        <p>Fresh onions from Tamale.</p>
+        <h4>GH₵4.50/kg</h4>
+       <button
+class="solid-button full"
+onclick="openChat('onions','Coastal Fresh','GH₵3.00/kg')">
+Message Farmer
+</button>
+    </article>
+
+    <article class="market-item">
+        <img src="assets/cabbage.jpg" alt="Cabbage">
+        <h3>CABBAGE</h3>
+        <p>Organic cabbage harvested today.</p>
+        <h4>GH₵12 Each</h4>
+        <button
+class="solid-button full"
+onclick="openChat('cabbage','Leonards fresh','GH₵4.00/kg')">
+Message Farmer
+</button>
+    </article>
+
+    <article class="market-item">
+        <img src="assets/cassava.jpg" alt="Cassava">
+        <h3>CASSAVA</h3>
+        <p>Fresh cassava from local farms.</p>
+        <h4>GH₵60/Bag</h4>
+        <button
+class="solid-button full" 
+onclick="openChat('cassava','Coastal Fresh','GH₵3.00/kg')">
+Message Farmer
+</button>
+    </article>
+
+    <article class="market-item">
+        <img src="assets/plantain.jpg" alt="Plantain">
+        <h3>PLANTAIN</h3>
+        <p>Ready for harvest.</p>
+        <h4>GH₵25/Bunch</h4>
+          <button
+class="solid-button full" 
+onclick="openChat('plantain','Aboagye Plantation','GH₵3.00/kg')">
+Message Farmer
+</button>
+    </article>
+
+</section>
+      </div>
+
+      <aside class="market-side">
+        <section class="work-panel">
+          <div class="panel-heading">
+            <h2>Buyer request board</h2>
+            <span>Live demand</span>
+          </div>
+          <div class="request-card">
+            <strong>Green Valley Restaurant</strong>
+            <span>Needs 240 kg tomatoes today</span>
+          </div>
+          <div class="request-card">
+            <strong>FreshMart Depot</strong>
+            <span>Needs 1.2 tons avocado with cold-chain delivery</span>
+          </div>
+          <div class="request-card">
+            <strong>Northside Processor</strong>
+            <span>Needs 3 tons maize by Friday</span>
+          </div>
+        </section>
+
+        <section class="work-panel chat-panel" id="chat">
+          <div class="panel-heading">
+            <h2>Farmer-buyer chat</h2>
+            <span>Connected</span>
+          </div>
+          <div class="chat-thread" id="chatThread">
+            <div class="chat-message farmer">
+              <strong>Griffeon Farms</strong>
+              <p>The tomatoes were harvested this morning and are ready for pickup.</p>
+            </div>
+            <div class="chat-message buyer">
+              <strong>Green Valley Restaurant</strong>
+              <p>Can you reserve 240 kg and confirm delivery by 2 PM?</p>
+            </div>
+          </div>
+          <form class="chat-compose" id="chatForm">
+            <input id="chatInput" type="text" placeholder="Type a message to the farmer or buyer">
+            <button class="solid-button" type="submit">Send</button>
+          </form>
+        </section>
+      </aside>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Real-time Logistics | AgroLink</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="dashboard.html">
+      <span class="brand-mark leaf-mark">AL</span>
+      <span>AgroLink</span>
+    </a>
+    <nav class="nav-links" aria-label="Logistics navigation">
+      <a href="index.html">Homepage</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="farmers.html">Farmers</a>
+      <a href="buyers.html">Buyers</a>
+      <a href="marketplace.html">Marketplace</a>
+      <a class="active" href="logistics.html">Real-time Logistics</a>
+    </nav>
+    <div class="auth-links">
+      <a class="ghost-button" href="index.html">Log out</a>
+    </div>
+  </header>
+
+  <main class="dashboard-shell">
+    <section class="dashboard-hero">
+      <div>
+        <p class="eyebrow">Real-time logistics</p>
+        <h1>Track produce from farm gate to buyer doorstep.</h1>
+        <p class="hero-text">Coordinate pickup, driver assignment, route optimization, delivery status, and freshness checks in one real-time operations view.</p>
+      </div>
+      <a class="solid-button large" href="marketplace.html">Assign delivery</a>
+    </section>
+
+    <section class="dashboard-grid" aria-label="Logistics summary">
+      <article class="stat-card">
+        <span>Trucks online</span>
+        <strong>12</strong>
+        <small>4 cold-chain ready</small>
+      </article>
+      <article class="stat-card">
+        <span>Average ETA</span>
+        <strong>42m</strong>
+        <small>Live traffic adjusted</small>
+      </article>
+      <article class="stat-card">
+        <span>Route savings</span>
+        <strong>31km</strong>
+        <small>Today</small>
+      </article>
+      <article class="stat-card">
+        <span>Freshness alerts</span>
+        <strong>0</strong>
+        <small>All clear</small>
+      </article>
+    </section>
+
+    <section class="logistics-grid">
+      <article class="work-panel route-board">
+        <div class="panel-heading">
+          <h2>Live route AG-1234</h2>
+          <span>In transit</span>
+        </div>
+        <img src="assets/logistics-dashboard.png" alt="AgroLink logistics route map">
+      </article>
+
+      <article class="work-panel">
+        <div class="panel-heading">
+          <h2>Delivery timeline</h2>
+          <span>Today</span>
+        </div>
+        <div class="route-row done">
+          <span>Order confirmed</span>
+          <strong>10:30</strong>
+        </div>
+        <div class="route-row done">
+          <span>Picked up from Griffeon Farms</span>
+          <strong>11:15</strong>
+        </div>
+        <div class="route-row active">
+          <span>In transit to Green Valley Restaurant</span>
+          <strong>12:05</strong>
+        </div>
+        <div class="route-row">
+          <span>Delivery confirmation</span>
+          <strong>12:47</strong>
+        </div>
+      </article>
+
+      <article class="work-panel">
+        <div class="panel-heading">
+          <h2>Driver and vehicle</h2>
+          <span>Verified</span>
+        </div>
+        <div class="driver-profile">
+          <div class="avatar"></div>
+          <div>
+            <strong>John Doe</strong>
+            <span>Cold-chain van | TGS-1234-20</span>
+          </div>
+        </div>
+        <div class="sensor-list">
+          <div><span>Temperature</span><strong>4.2 C</strong></div>
+          <div><span>Humidity</span><strong>72%</strong></div>
+          <div><span>Door status</span><strong>Sealed</strong></div>
+        </div>
+      </article>
+
+      <article class="work-panel">
+        <div class="panel-heading">
+          <h2>Logistics queue</h2>
+          <span>Next pickups</span>
+        </div>
+        <div class="request-card">
+          <strong>Bell Peppers</strong>
+          <span>Green Valley Co-op to FreshMart Depot</span>
+        </div>
+        <div class="request-card">
+          <strong>Maize</strong>
+          <span>North Ridge Farms to Northside Processor</span>
+        </div>
+        <div class="request-card">
+          <strong>Carrots</strong>
+          <span>Coastal Fresh to Market Hub</span>
+        </div>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
